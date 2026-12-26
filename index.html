@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Personal portfolio of an engineering student.">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <header class="header">
+        <nav class="navigation">
+            <h2 class="logo">TS</h2>
+
+            <div class="nav-links">
+                <a href="#about">About</a>
+                <a href="#skills">Skills</a>
+                <a href="#projects">Projects</a>
+                <a href="#contact">Contact</a>
+            </div>
+
+            <button type="button" id="themeButton" class="theme-button"
+                aria-label="Switch between dark and light mode">Dark Mode</button>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <img src="Black Minimal Business Personal Profile Linkedin Banner.png"
+                 alt="Personal portfolio banner" class="banner-image">
+        </section>
+
+        <section id="about" class="section">
+            <h3>About</h3>
+            <p>
+                I'm an Engineering student with a growing interest in software development,
+                technology and real-world problem-solving. I enjoy exploring how software
+                works behind the scenes, from designing user interfaces to developing backend
+                systems and managing databases.
+            </p>
+            <p>
+                My learning journey involves working with C++, HTML, CSS, JavaScript, Node.js,
+                Express.js, PostgreSQL and SQL. I've worked on projects like
+                <strong>GlanceMira</strong>, a digital platform focused on exploring local
+                tourism and culture, and a <strong>Property Rent Management System</strong>,
+                where I explored backend development and database integration.
+            </p>
+            <p>
+                Beyond academics, I've participated in innovation-driven competitions,
+                including the Smart India Hackathon internal selection, where my team earned
+                a place among the Top 50 teams.
+            </p>
+            <p>
+                I believe engineering is not just about learning programming languages or
+                frameworks, but understanding problems, building meaningful solutions and
+                continuously improving the way we think and work.
+            </p>
+            <p>
+                I'm currently focused on strengthening my technical foundations, exploring
+                software engineering and turning ideas into practical implementations.
+            </p>
+        </section>
+
+        <section id="skills" class="section">
+            <h3>Skills</h3>
+            <div class="card-grid">
+                <div class="card">
+                    <h4>Web Development</h4>
+                    <ul>
+                        <li>HTML</li>
+                        <li>CSS</li>
+                        <li>JavaScript</li>
+                    </ul>
+                </div>
+                <div class="card">
+                    <h4>Databases</h4>
+                    <ul>
+                        <li>PostgreSQL</li>
+                        <li>SQL</li>
+                    </ul>
+                </div>
+                <div class="card">
+                    <h4>Interpersonal Skills</h4>
+                    <ul>
+                        <li>Teamwork</li>
+                        <li>Communication</li>
+                        <li>Problem Solving</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="section">
+            <h3>Projects &amp; Participations</h3>
+            <div class="card-grid">
+                <div class="card">
+                    <h4>Projects</h4>
+                    <ul>
+                        <li><strong>GlanceMira:</strong> A digital platform focused on exploring local tourism and culture.</li>
+                        <li><strong>Property Rent Management System:</strong> A project exploring backend development and database integration.</li>
+                    </ul>
+                </div>
+                <div class="card">
+                    <h4>Participations</h4>
+                    <ul>
+                        <li><strong>Jarvis 1.0</strong> - An inter-branch hackathon.</li>
+                        <li><strong>Neofuture</strong> - A national-level hackathon.</li>
+                        <li><strong>IEEE</strong> - A problem-solving approach.</li>
+                        <li>Smart India Hackathon internal selection.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="section">
+            <h3>Contact Form</h3>
+            <form id="contactForm" novalidate>
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name"
+                       placeholder="Enter your name" required>
+
+                <label for="email">Email:</label>
+                <input type="text" id="email" name="email"
+                       placeholder="Enter your email" required>
+                <small id="emailError" class="error-message" aria-live="polite"></small>
+
+                <label for="message">Message:</label>
+                <textarea id="message" name="message"
+                          placeholder="Drop your message" rows="6" required></textarea>
+
+                <button type="submit" class="submit-button">Submit</button>
+                <p id="formMessage" class="form-message" aria-live="polite"></p>
+            </form>
+        </section>
+    </main>
+
+    <button type="button" id="backToTop" aria-label="Back to top">↑</button>
+</body>
+</html>
